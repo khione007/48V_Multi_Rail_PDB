@@ -16,13 +16,13 @@ The input goes through a 10 A fuse, a TVS diode and two 100 uF capacitors before
 
 ## Schematic
 
-![Schematic](images/schematic.png)
+![Schematic](schematic.png)
 
 ## 3D renders
 
-![Top](images/48V_Multi_Rail_PDB_Top.png)
-![Angle](images/48V_Multi_Rail_PDB_Bottom_Angle.png)
-![Bottom](images/48V_Multi_Rail_PDB_Bottom.png)
+![Top](48V_Multi_Rail_PDB_Top.png)
+![Angle](48V_Multi_Rail_PDB_Bottom_Angle.png)
+![Bottom](48V_Multi_Rail_PDB_Bottom.png)
 
 (Inductors, fuse, D1 and D2 show only pads because there is no 3D model for them.)
 
